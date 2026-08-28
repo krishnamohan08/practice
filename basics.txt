@@ -1,0 +1,18 @@
+small linux project 
+
+mkdir devops
+cd devops
+
+mkdir logs scripts backup
+
+touch logs/app.log
+touch scripts/test.sh
+
+echo "Application started" > logs/app.log
+echo "ERROR: Database connection failed" >> logs/app.log
+
+cat logs/app.log
+grep "ERROR" logs/app.log
+
+cp logs/app.log backup/
+ls -l backup/
