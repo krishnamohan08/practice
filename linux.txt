@@ -1,0 +1,10 @@
+| Command | Purpose                | Example    |
+| ------- | ---------------------- | ---------- |
+| `pwd`   | Show current directory | `pwd`      |
+| `ls`    | List files             | `ls`       |
+| `ls -l` | Detailed listing       | `ls -l`    |
+| `ls -a` | Show hidden files      | `ls -a`    |
+| `cd`    | Change directory       | `cd /home` |
+| `cd ..` | Go one directory back  | `cd ..`    |
+| `cd ~`  | Go to home directory   | `cd ~`     |
+| `clear` | Clear terminal         | `clear`    |
